@@ -1894,7 +1894,6 @@ def get_economic_calendar(days_ahead: int = 45) -> pd.DataFrame:
 
 
 @st.cache_data(ttl=120, show_spinner=False)
-@st.cache_data(ttl=120, show_spinner=False)
 def load_sector_board() -> pd.DataFrame:
     """Sector ETF snapshot — 1D and ~1W change via Yahoo."""
     sectors = {
