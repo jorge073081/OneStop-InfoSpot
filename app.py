@@ -5487,7 +5487,7 @@ if nav == "🔎 Discover":
         "Free discovery · trending · rankings · low-cap · narratives. "
         "Built for traffic: one shared Discover snapshot (~30 min), categories up to ~60 min, low-cap once daily. Users share cache instead of spamming CoinGecko."
     )
-
+    st.caption("Market discovery data provided by [CoinGecko](https://coingecko.com).")
     sub = st.radio(
         "View",
         ["Trending", "Gainers / Losers", "Low-cap band", "Narratives"],
